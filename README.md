@@ -7,7 +7,7 @@
 
 ### Securing Systems. Leading Response.
 
-**Information Security Management & Incident Response · Cyber Governance & DFIR · Cloud & AI Security**  
+**Information Security Management & Incident Response · Cyber Governance & DFIR · Cloud & AI Security · Building Secure Systems**  
 *MPhil Intelligent Computing Systems (Ashesi University) · First Class BSc IT (Overall Best Undergraduate Student, GCTU)*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-isaac--ansah--amoah-0F2942?style=flat-square&logo=linkedin&logoColor=38D9C0)](https://www.linkedin.com/in/isaac-ansah-amoah/)
@@ -40,8 +40,8 @@ With **15+ years of high-trust intelligence and secure systems experience** comb
 
 | Repository | Focus | Stack / Highlights |
 | :--- | :--- | :--- |
-| **[student-records-portal](https://github.com/isanamoa/student-records-portal)** | Secure university portal implementing **WebAuthn/FIDO2 passkey authentication**, **server-side RBAC & ownership authorization** (IDOR defense), and an **AES-256-GCM** tamper-detection security lab *(ICS570, Ashesi University)* | `Node.js` · `Express` · `SimpleWebAuthn` · `AES-256-GCM` · `SQLite` |
-| **[MLE-PROSIT-2](https://github.com/isanamoa/MLE-PROSIT-2)** | Responsible credit scoring for digital micro-lending: calibrated default classification, Kenya → Ghana transfer study, **fairness & regulatory audit**, and explainable scoring service *(ICS553, Ashesi University)* | `Python` · `Jupyter` · `ML Fairness & Audit` |
+| **[student-records-portal](https://github.com/isanamoa/student-records-portal)** | Secure university portal implementing **WebAuthn/FIDO2 passkey authentication**, **server-side RBAC & ownership authorization** (IDOR defense), and an **AES-256-GCM** tamper-detection security lab *(Ashesi University)* | `Node.js` · `Express` · `SimpleWebAuthn` · `AES-256-GCM` · `SQLite` |
+| **[MLE-PROSIT-2](https://github.com/isanamoa/MLE-PROSIT-2)** | Responsible credit scoring for digital micro-lending: calibrated default classification, Kenya → Ghana transfer study, **fairness & regulatory audit**, and explainable scoring service *(Ashesi University)* | `Python` · `Jupyter` · `ML Fairness & Audit` |
 | **[audiophile-web-app](https://github.com/isanamoa/audiophile-web-app)** | Production-grade responsive e-commerce web application with structured cart and checkout flows | `Next.js` · `JavaScript` |
 | **[devjobs-nextapp](https://github.com/isanamoa/devjobs-nextapp)** | Full-stack software developer job discovery and filtering web application | `Next.js` · `JavaScript` |
 
@@ -55,7 +55,7 @@ With **15+ years of high-trust intelligence and secure systems experience** comb
 ### Academic Background & Honours
 
 - **MPhil, Intelligent Computing Systems (Software Engineering Option)** — *Ashesi University* (2026 – Present)  
-  *Focus: Information Security Management & Incident Response (ICS573), Cloud Computing & Security (ICS534), Cyber Security Essentials (ICS570), Machine Learning, NLP & Software Engineering.*
+  *Focus: Information Security Management & Incident Response, Cloud Computing, Cyber Security Essentials, Machine Learning, NLP & Software Engineering.*
 - **BSc, Information Technology — First Class Honours** — *Ghana Communication Technology University (GCTU)*  
   *Overall Best Undergraduate Student (2021).*
 - **Certified Front-End Developer** — *Azubi Africa*  

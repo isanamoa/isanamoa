@@ -7,8 +7,7 @@
 
 ### Securing Systems. Leading Response.
 
-**Information Security Management & Incident Response · Cyber Governance & DFIR · Cloud & AI Security · Building Secure Systems**  
-*MPhil Intelligent Computing Systems (Ashesi University) · First Class BSc IT (Overall Best Undergraduate Student, GCTU)*
+**Information Security Management & Incident Response · Cyber Governance & DFIR · Cloud & AI Security · Building Secure Systems** · *MPhil Intelligent Computing Systems (Ashesi University)*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-isaac--ansah--amoah-0F2942?style=flat-square&logo=linkedin&logoColor=38D9C0)](https://www.linkedin.com/in/isaac-ansah-amoah/)
 [![Email](https://img.shields.io/badge/Email-isaacansaha%40gmail.com-0D5C63?style=flat-square&logo=gmail&logoColor=white)](mailto:isaacansaha@gmail.com)

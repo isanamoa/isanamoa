@@ -44,11 +44,6 @@ With **15+ years of high-trust intelligence and secure systems experience** comb
 | **[audiophile-web-app](https://github.com/isanamoa/audiophile-web-app)** | Production-grade responsive e-commerce web application with structured cart and checkout flows | `Next.js` · `JavaScript` |
 | **[devjobs-nextapp](https://github.com/isanamoa/devjobs-nextapp)** | Full-stack software developer job discovery and filtering web application | `Next.js` · `JavaScript` |
 
-> **Upcoming Public Security Releases (Sanitized Applied MPhil Research & Toolkits):**
-> - **Incident Timeline Studio** — Hybrid deterministic-skeleton + constrained-LLM incident timeline reconstruction & verifier addressing the SIEM *"Logged-Time Trap"* for audit-safe 24-hour statutory reporting.
-> - **BoG CISD 2026 & PICERL Starter Kit** — Board governance templates, SANS PICERL / NIST SP 800-61 Rev. 3 playbooks, and custom Wazuh SIEM/XDR XML correlation rules.
-> - **Cloud Security & DevSecOps Labs** — Least-privilege AWS/Azure/GCP IAM, KMS encryption, multi-AZ VPC isolation, Terraform IaC, non-root containers, and `gitleaks` CI/CD pipelines.
-
 ---
 
 ### Academic Background & Honours
